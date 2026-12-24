@@ -66,7 +66,7 @@ with its fix.
    what the agent is given. If the agent judges a change, trace the problem to
    the change that introduced it and show it was absent before. Exclude problems
    known only from the tested agent's own past findings or the fixes they led to
-   (`testing` principle 2). Twenty to fifty tasks suffice
-   while changes have large effects (power analysis: principle 1).
-   Cover tasks where a behavior should and should not occur (`testing`
-   principle 7); track latency, tokens, cost, tool calls and errors.
+   (`testing` principle 2). Twenty to fifty tasks suffice while changes have
+   large effects (power analysis: principle 1). Cover tasks where a behavior
+   should and should not occur (`testing` principle 7); track latency, tokens,
+   cost, tool calls and errors.
