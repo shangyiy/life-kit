@@ -36,9 +36,9 @@ with its fix.
    or wording ([`test-oracle`](../test-oracle/SKILL.md): no hyperassertions;
    reference solutions: `testing` principle 2). Multi-part tasks may need
    partial credit (`test-oracle`: grade only where the spec grades). A finding
-   not among the expected ones is unresolved, not wrong: report it apart until
-   an independent judge settles it. If real, it is not a false alarm, and the
-   score on expected findings stays unchanged.
+   the case neither expects nor rules out is unresolved, not wrong: report it
+   apart until an independent judge settles it. If real, it is not a false
+   alarm, and the score on expected findings stays unchanged.
 3. **Choose and combine graders per task:** code where possible, a model where
    needed, humans sparingly to validate. Calibrate model graders against human
    experts with a clear rubric; one isolated call per dimension can help.
