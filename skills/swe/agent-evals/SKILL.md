@@ -35,7 +35,10 @@ with its fix.
    choice), and never its fit to a skill's or the eval's own format, sections
    or wording ([`test-oracle`](../test-oracle/SKILL.md): no hyperassertions;
    reference solutions: `testing` principle 2). Multi-part tasks may need
-   partial credit (`test-oracle`: grade only where the spec grades).
+   partial credit (`test-oracle`: grade only where the spec grades). A finding
+   the case neither expects nor rules out is unresolved, not wrong: report it
+   apart until an independent judge settles it. If real, it is not a false
+   alarm, and the score on expected findings stays unchanged.
 3. **Choose and combine graders per task:** code where possible, a model where
    needed, humans sparingly to validate. Calibrate model graders against human
    experts with a clear rubric; one isolated call per dimension can help.
@@ -58,7 +61,12 @@ with its fix.
 7. **Start early and small, with tasks from real use** (`testing` principle 10)
    and capability tasks for planned features; take expected findings from real
    history (failures found or fixed, reviews that happened) or seeded defects
-   ([`mutation-testing`](../mutation-testing/SKILL.md)). Twenty to fifty
-   suffice while changes have large effects (power analysis: principle 1).
-   Cover tasks where a behavior should and should not occur (`testing`
-   principle 7); track latency, tokens, cost, tool calls and errors.
+   ([`mutation-testing`](../mutation-testing/SKILL.md)). History gives leads,
+   not answers: keep a problem only once it is proven real and findable from
+   what the agent is given. If the agent judges a change, trace the problem to
+   the change that introduced it and show it was absent before. Exclude problems
+   known only from the tested agent's own past findings or the fixes they led to
+   (`testing` principle 2). Twenty to fifty tasks suffice while changes have
+   large effects (power analysis: principle 1). Cover tasks where a behavior
+   should and should not occur (`testing` principle 7); track latency, tokens,
+   cost, tool calls and errors.
